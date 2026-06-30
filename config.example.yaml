@@ -1,0 +1,19 @@
+# Ray-Ban Bridge Server Configuration
+
+# The Hermes webhook adapter endpoint
+hermes:
+  url: "http://localhost:8644/webhooks/rayban"
+  secret: "your-bridge-secret"
+
+# Bridge server settings
+server:
+  host: "0.0.0.0"
+  port: 9000
+
+# Optional: local storage for captured media (disabled by default)
+storage:
+  enabled: false
+  directory: "./captures"
+
+# Optional: log level (DEBUG, INFO, WARNING, ERROR)
+log_level: "INFO"
